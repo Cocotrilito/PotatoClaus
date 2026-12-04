@@ -20,7 +20,7 @@ It has the shape of a potato with a Christmas hat
 - [PotatoClaus.step](./PotatoClaus.step) 3D model in STEP format.
 
 <h2>Special Thanks</h2>
-A huge Thanks to the Fallen team and Hackclub for making this possible, and also to my mom and dad for helping me out with this crazy lock in <3
+This project is made possible thanks to the BakeBuild team THANKS <3>
 
 <h2>You might also like</h2>
 Check out some of my other projects:
